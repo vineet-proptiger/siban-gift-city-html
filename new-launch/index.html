@@ -219,6 +219,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .rs-lead-form .invalid-feedback{font-size:11px;margin-top:4px;color:#ef4444}
 #modalForm .thank-you-screen h4{color:#333230!important;text-shadow:none!important}
 #modalForm .thank-you-screen p{color:#4A4846!important;text-shadow:none!important}
+.overview-desc.is-collapsed{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:10;overflow:hidden}
     </style>
   </head>
   <body class="relative min-h-screen bg-white">
@@ -503,46 +504,54 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
               style="background: linear-gradient(160deg, #ffffff 0%, #FAF8F6 100%); border: 1.5px solid #AF751C;"
             >
               <div>
-                <p class="overview-desc" style="font-size: 16px; font-family: 'Poppins', sans-serif; color: #4A4846; text-align: left; line-height: 1.68; margin: 0;">
+                <p id="overviewDesc" class="overview-desc is-collapsed" style="font-size: 16px; font-family: 'Poppins', sans-serif; color: #4A4846; text-align: left; line-height: 1.68; margin: 0;">
                   Welcome to Siban by United Yogi LLP—one of the most sought-after new residential launches in India’s premier global financial and IT hub. Thoughtfully designed for modern families and forward-thinking investors, Siban offers spacious 1, 2 & 3 BHK apartments across a versatile range of layouts and budgets.
                   <br />
                   Set amid 1 lakh sq. ft. of dedicated recreational space with over 60+ lifestyle amenities, this IGBC Platinum-certified development promises greener living, lower energy footprints, and an elevated everyday experience. With possession scheduled for December 2030, now is the ideal time to secure early-launch pricing and high long-term appreciation in Gandhinagar’s fastest-growing corridor.
                   <br />
                   Siban Gift City offers more than 60 amenities across 1 lakh sq. ft. and is IGBC Platinum certified.
                 </p>
+                <button
+                  id="overviewToggleBtn"
+                  type="button"
+                  class="mt-2 block text-sm font-semibold text-[#AF751C] underline underline-offset-2 hover:text-[#8D5D14]"
+                  aria-controls="overviewDesc"
+                  aria-expanded="false"
+                  onclick="toggleOverviewReadMore()"
+                >Read More</button>
+              </div>
 
-                <!-- Key Highlights Info Boxes -->
-                <div class="mt-6 pt-5 border-t border-[#AF751C]/20">
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div class="flex items-center gap-3.5 bg-white rounded-xl border border-[#EAE2DC] px-4 py-3.5 shadow-sm">
-                      <div class="w-11 h-11 rounded-full bg-[#FAF8F6] border border-[#AF751C]/30 flex items-center justify-center flex-shrink-0 text-[#AF751C]">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
-                          <path d="M9 22v-4h6v4"></path>
-                          <path d="M8 6h.01"></path><path d="M16 6h.01"></path>
-                          <path d="M12 6h.01"></path><path d="M12 10h.01"></path>
-                          <path d="M12 14h.01"></path><path d="M16 10h.01"></path>
-                          <path d="M16 14h.01"></path><path d="M8 10h.01"></path>
-                          <path d="M8 14h.01"></path>
-                        </svg>
-                      </div>
-                      <div>
-                        <div class="text-[15px] sm:text-[16px] font-extrabold text-[#333230] uppercase tracking-wider leading-tight" style="font-family: var(--font-jost);">60+ AMENITIES</div>
-                        <div class="text-[12.5px] sm:text-[13px] font-medium text-[#4A4846] uppercase tracking-wide mt-0.5 leading-snug">1 LAKH SQ. FT. • IGBC PLATINUM</div>
-                      </div>
+              <!-- Key Highlights Info Boxes -->
+              <div class="mt-6 pt-5 border-t border-[#AF751C]/20">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex items-center gap-3.5 bg-white rounded-xl border border-[#EAE2DC] px-4 py-3.5 shadow-sm">
+                    <div class="w-11 h-11 rounded-full bg-[#FAF8F6] border border-[#AF751C]/30 flex items-center justify-center flex-shrink-0 text-[#AF751C]">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                        <path d="M9 22v-4h6v4"></path>
+                        <path d="M8 6h.01"></path><path d="M16 6h.01"></path>
+                        <path d="M12 6h.01"></path><path d="M12 10h.01"></path>
+                        <path d="M12 14h.01"></path><path d="M16 10h.01"></path>
+                        <path d="M16 14h.01"></path><path d="M8 10h.01"></path>
+                        <path d="M8 14h.01"></path>
+                      </svg>
                     </div>
+                    <div>
+                      <div class="text-[15px] sm:text-[16px] font-extrabold text-[#333230] uppercase tracking-wider leading-tight" style="font-family: var(--font-jost);">60+ AMENITIES</div>
+                      <div class="text-[12.5px] sm:text-[13px] font-medium text-[#4A4846] uppercase tracking-wide mt-0.5 leading-snug">1 LAKH SQ. FT. • IGBC PLATINUM</div>
+                    </div>
+                  </div>
 
-                    <div class="flex items-center gap-3.5 bg-white rounded-xl border border-[#EAE2DC] px-4 py-3.5 shadow-sm">
-                      <div class="w-11 h-11 rounded-full bg-[#FAF8F6] border border-[#AF751C]/30 flex items-center justify-center flex-shrink-0 text-[#AF751C]">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                          <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                        </svg>
-                      </div>
-                      <div>
-                        <div class="text-[15px] sm:text-[16px] font-extrabold text-[#333230] uppercase tracking-wider leading-tight" style="font-family: var(--font-jost);">1, 2 &amp; 3 BHK</div>
-                        <div class="text-[12.5px] sm:text-[13px] font-medium text-[#4A4846] uppercase tracking-wide mt-0.5 leading-snug">APARTMENTS • DEC, 2030</div>
-                      </div>
+                  <div class="flex items-center gap-3.5 bg-white rounded-xl border border-[#EAE2DC] px-4 py-3.5 shadow-sm">
+                    <div class="w-11 h-11 rounded-full bg-[#FAF8F6] border border-[#AF751C]/30 flex items-center justify-center flex-shrink-0 text-[#AF751C]">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="text-[15px] sm:text-[16px] font-extrabold text-[#333230] uppercase tracking-wider leading-tight" style="font-family: var(--font-jost);">1, 2 &amp; 3 BHK</div>
+                      <div class="text-[12.5px] sm:text-[13px] font-medium text-[#4A4846] uppercase tracking-wide mt-0.5 leading-snug">APARTMENTS • DEC, 2030</div>
                     </div>
                   </div>
                 </div>
@@ -551,14 +560,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
           </div>
 
           <!-- Right Side: Elevation Image -->
-          <div class="w-full lg:w-5/12 flex flex-col" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
-            <div class="image_caption_wrap relative overflow-hidden rounded-2xl shadow-lg border border-[#AF751C]/20 bg-white w-full aspect-square lg:aspect-auto lg:flex-1">
+          <div class="w-full lg:w-5/12 flex flex-col justify-center" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+            <div class="image_caption_wrap relative overflow-hidden rounded-2xl shadow-lg border border-[#AF751C]/20 bg-white w-full aspect-square">
               <img
                 src=""
                 data-config-src="overview"
                 data-config-alt="overview"
                 alt=""
-                class="overview-img w-full h-full object-cover rounded-2xl transition-transform duration-700 hover:scale-105 lg:absolute lg:inset-0"
+                class="overview-img w-full h-full object-contain rounded-2xl transition-transform duration-700 hover:scale-105"
               />
             </div>
           </div>
@@ -2159,27 +2168,14 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 
       // 3. Overview Read More / Read Less Toggle
       function toggleOverviewReadMore() {
-        const expanded = document.getElementById("overviewExpandedText");
-        const dots = document.getElementById("overviewCollapsedDots");
-        const btnText = document.getElementById("overviewToggleBtnText");
-        const btnIcon = document.getElementById("overviewToggleBtnIcon");
-        if (expanded && dots && btnText && btnIcon) {
-          if (expanded.classList.contains("hidden")) {
-            expanded.classList.remove("hidden");
-            expanded.classList.add("inline");
-            dots.classList.add("hidden");
-            dots.classList.remove("inline");
-            btnText.textContent = "Read Less";
-            btnIcon.classList.add("rotate-180");
-          } else {
-            expanded.classList.add("hidden");
-            expanded.classList.remove("inline");
-            dots.classList.remove("hidden");
-            dots.classList.add("inline");
-            btnText.textContent = "Read More";
-            btnIcon.classList.remove("rotate-180");
-          }
-        }
+        const paragraph = document.getElementById("overviewDesc");
+        const button = document.getElementById("overviewToggleBtn");
+        if (!paragraph || !button) return;
+
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        paragraph.classList.toggle("is-collapsed", expanded);
+        button.setAttribute("aria-expanded", String(!expanded));
+        button.textContent = expanded ? "Read More" : "Read Less";
       }
 
       // 4. Amenities Sliding Carousel (Seamless Endless Loop)
