@@ -17,12 +17,12 @@ window.THEME_COLORS = {
 // ===============================================================
 window.PROJECT_ID = "3447109";
 window.PROJECT_NAME = "Siban Gift City";
-window.PROJECT_SHORT_NAME = "Siban";
+window.PROJECT_SHORT_NAME = "Siban Gift City";
 window.DEVELOPER_NAME = "United Yogi LLP";
 window.CITY_ID = "2";
 window.CITY_DISPLAY = "Ahmedabad"; 
 window.CITY_SLUG = "ahmedabad";
-window.PROJECT_LOCATION = "Gift City, Gandhinagar, Gujarat";
+window.PROJECT_LOCATION = "Gandhinagar, Gujarat";
 window.PROJECT_PRICE = "₹ 1 Cr*";
 window.PROJECT_CONFIG = "1, 2 & 3 BHK Apartments";
 window.PROJECT_STATUS = "New Launch";
